@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0B132B;
+    color: #F8F7F1;
+    overflow-x: hidden;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-serif {
+    font-family: 'Cinzel', 'Fraunces', serif;
+  }
+
+  .font-display {
+    font-family: 'Fraunces', 'Cinzel', serif;
+  }
+
+  .font-ui,
+  .font-pixel {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.015em;
+  }
+}
+
+/* Radiant Metallic Gold Hero Heading (Solid luminous gold for guaranteed crispness) */
+.gold-title-gradient {
+  color: #FFE49E;
+  text-shadow:
+    0 3px 0 #3A1F0D,
+    0 10px 28px rgba(7, 13, 31, 0.92),
+    0 0 36px rgba(255, 209, 102, 0.48);
+}
+
+/* Refined Natural Storybook Wood & Parchment Surfaces */
+.wood-panel {
+  background: linear-gradient(165deg, rgba(44, 28, 20, 0.96) 0%, rgba(28, 18, 13, 0.98) 100%);
+  border: 1.5px solid rgba(230, 188, 120, 0.38);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 240, 204, 0.16),
+    0 18px 42px rgba(4, 8, 20, 0.58);
+}
+
+.wood-sign {
+  background: linear-gradient(180deg, rgba(58, 37, 25, 0.96) 0%, rgba(36, 22, 15, 0.98) 100%);
+  border: 1.5px solid rgba(230, 188, 120, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 214, 0.2),
+    0 12px 28px rgba(4, 8, 20, 0.55);
+}
+
+.parchment-card {
+  background: linear-gradient(180deg, #FCF9F2 0%, #F6EDE0 100%);
+  color: #261810;
+  border: 1.5px solid rgba(152, 112, 84, 0.42);
+  box-shadow:
+    inset 0 1px 0 #FFFFFF,
+    0 14px 32px rgba(6, 11, 26, 0.42);
+}
+
+.parchment-inset {
+  background-color: #FFFFFF;
+  border: 1.5px solid rgba(152, 112, 84, 0.45);
+  box-shadow: inset 0 1px 3px rgba(42, 22, 11, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.parchment-inset:focus {
+  border-color: #987054;
+  box-shadow: 0 0 0 3px rgba(255, 209, 102, 0.35);
+}
+
+/* Smooth Tactile Buttons */
+.btn-rpg {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.22s ease;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-rpg:hover:not(:disabled) {
+  transform: translateY(-1.5px);
+  filter: brightness(1.06);
+}
+
+.btn-rpg:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-crimson {
+  background: linear-gradient(180deg, #DF3737 0%, #B91C1C 100%);
+  color: #FFFDF9;
+  border-color: rgba(255, 209, 102, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 8px 20px rgba(185, 28, 28, 0.35);
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, #FFE082 0%, #F5B841 100%);
+  color: #241409;
+  border-color: rgba(152, 112, 84, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 8px 20px rgba(245, 184, 65, 0.28);
+}
+
+.btn-cream {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4E8D2 100%);
+  color: #241409;
+  border-color: rgba(152, 112, 84, 0.5);
+  box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+.btn-pine {
+  background: linear-gradient(180deg, #3A7D5C 0%, #24573F 100%);
+  color: #FFFDF9;
+  border-color: rgba(230, 188, 120, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 18px rgba(36, 87, 63, 0.32);
+}
+
+/* Smooth Snowfall Particles */
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  88% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(24px, 106vh, 0) rotate(240deg);
+    opacity: 0;
+  }
+}
+
+.snowflake {
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+/* Clean English Midnight CartoDB Atlas Styling */
+.winter-map-container .leaflet-container {
+  background: #0D162C;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.winter-map-container .leaflet-tile-pane {
+  filter: invert(96%) hue-rotate(192deg) brightness(90%) contrast(106%) saturate(65%);
+}
+
+.winter-map-container .leaflet-popup-content-wrapper {
+  background: #FCF9F2;
+  color: #261810;
+  border: 1.5px solid rgba(152, 112, 84, 0.55);
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(4, 8, 20, 0.48);
+}
+
+.winter-map-container .leaflet-popup-tip {
+  background: #FCF9F2;
+  border-right: 1.5px solid rgba(152, 112, 84, 0.55);
+  border-bottom: 1.5px solid rgba(152, 112, 84, 0.55);
+}
+
+.winter-map-container .city-pill-tooltip {
+  background: rgba(11, 19, 43, 0.88);
+  border: 1px solid rgba(255, 209, 102, 0.55);
+  border-radius: 999px;
+  color: #FFF9E3;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+}
+
+.winter-map-container .city-pill-tooltip::before {
+  display: none;
+}
+
+.winter-map-container .leaflet-control-attribution {
+  background: rgba(11, 19, 43, 0.82) !important;
+  color: #94A3B8 !important;
+  font-size: 10px;
+}
+
+.winter-map-container .leaflet-control-attribution a {
+  color: #FFD166 !important;
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -44;
+  }
+}
+
+.sleigh-dash-line {
+  animation: dashFlow 1.6s linear infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B132B;
+}
+::-webkit-scrollbar-thumb {
+  background: #263B57;
+  border-radius: 999px;
+  border: 2px solid #0B132B;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD166;
+}
